@@ -1,0 +1,35 @@
+h2{
+color: rgb(84, 18, 236);
+text-align: center;
+font-weight: bolder;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+
+
+}
+
+p{color: white;
+text-align: center;}
+
+
+
+img{
+width: 300px;
+height: 280px;
+border-radius: 10px;
+
+}
+
+button{
+
+background-color: rgb(84, 18, 236);
+width: 80px;
+height: 50px;
+
+}
+body{
+background-color: #000000;
+
+
+
+}
